@@ -1,0 +1,28 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+
+# VS Code settings
+.vscode/
+
+# MacOS system file
+.DS_Store
+
+# Windows system files
+Thumbs.db
+
+# Logs and databases (if added later)
+*.log
+*.sqlite
+*.db
+
+# Build / distribution folders
+build/
+dist/
+*.egg-info/
